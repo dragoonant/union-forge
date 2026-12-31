@@ -14,5 +14,7 @@ test-results/
 playwright-report/
 e2e-out/
 *.log
+__pycache__/
+*.pyc
 .DS_Store
 Thumbs.db
